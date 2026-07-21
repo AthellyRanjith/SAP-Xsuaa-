@@ -1,0 +1,47 @@
+{
+  "scopes": [
+    {
+      "name": "$XSAPPNAME.EmployeeViewer",
+      "description": "EmployeeViewer"
+    },
+    {
+      "name": "$XSAPPNAME.EmployeeAdmin",
+      "description": "EmployeeAdmin"
+    }
+  ],
+  "attributes": [
+    {
+      "name": "Department",
+      "description": "Department",
+      "valueType": "s",
+      "valueRequired": false
+    }
+  ],
+  "role-templates": [
+    {
+      "name": "EmployeeViewer",
+      "description": "generated",
+      "scope-references": [
+        "$XSAPPNAME.EmployeeViewer"
+      ],
+      "attribute-references": []
+    },
+    {
+      "name": "EmployeeAdmin",
+      "description": "generated",
+      "scope-references": [
+        "$XSAPPNAME.EmployeeAdmin"
+      ],
+      "attribute-references": []
+    },
+    {
+      "name": "userattributes",
+      "description": "generated",
+      "default-role-name": "Attributes of a User",
+      "scope-references": [],
+      "attribute-references": [
+        "Department"
+      ]
+    }
+  ]
+}

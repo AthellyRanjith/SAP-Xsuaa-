@@ -1,0 +1,6 @@
+empID,empName,salary,department,deptID
+1001,John,55000,HR,1
+1002,Alice,65000,Finance,2
+1003,David,70000,HR,1
+1004,Emma,50000,IT,3
+1005,Sophia,72000,Finance,2
